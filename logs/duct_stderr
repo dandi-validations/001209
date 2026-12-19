@@ -1,0 +1,45 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:57:17,743 [    INFO] Validating 12 files
+2026-12-19 12:57:26,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:27,348 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:27,385 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:27,558 [    INFO] [1/12] sub-MonkeyX-held-in-minival/sub-MonkeyX-held-in-minival_ses-20121207_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:27,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:28,237 [    INFO] [2/12] sub-MonkeyX-held-in-minival/sub-MonkeyX-held-in-minival_ses-20121210_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:28,346 [    INFO] [3/12] sub-MonkeyX-held-in-minival/sub-MonkeyX-held-in-minival_ses-20121212_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:28,539 [    INFO] [4/12] sub-MonkeyX-held-in-minival/sub-MonkeyX-held-in-minival_ses-20121206_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:29,492 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:29,504 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:29,599 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:29,652 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:57:31,012 [    INFO] [5/12] sub-MonkeyX-held-out-calib/sub-MonkeyX-held-out-calib_ses-20121219_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:31,888 [    INFO] [6/12] sub-MonkeyX-held-out-calib/sub-MonkeyX-held-out-calib_ses-20121213_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:32,080 [    INFO] [7/12] sub-MonkeyX-held-out-calib/sub-MonkeyX-held-out-calib_ses-20121218_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:33,475 [    INFO] [8/12] sub-MonkeyX-held-in-calib/sub-MonkeyX-held-in-calib_ses-20121206_behavior+ecephys.nwb: 17 issues
+2026-12-19 12:57:33,519 [    INFO] [9/12] sub-MonkeyX-held-in-calib/sub-MonkeyX-held-in-calib_ses-20121210_behavior+ecephys.nwb: 17 issues
+2026-12-19 12:57:33,790 [    INFO] [10/12] sub-MonkeyX-held-in-calib/sub-MonkeyX-held-in-calib_ses-20121207_behavior+ecephys.nwb: 17 issues
+2026-12-19 12:57:34,110 [    INFO] [11/12] sub-MonkeyX-held-in-calib/sub-MonkeyX-held-in-calib_ses-20121212_behavior+ecephys.nwb: 17 issues
+2026-12-19 12:57:34,516 [    INFO] [12/12] sub-MonkeyX-held-out-calib/sub-MonkeyX-held-out-calib_ses-20121214_behavior+ecephys.nwb: 18 issues
+2026-12-19 12:57:35,604 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 224
+By severity:
+  ERROR: 8
+  WARNING: 204
+  INFO: 12
+By validator:
+  nwbinspector: 212
+  dandi: 12
+By standard:
+  N/A: 212
+  DANDI-LAYOUT: 12
+2026-12-19 12:57:35,604 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.57.15Z-4036.log
+2026-12-19 12:57:36,211 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.57.36Z-8503.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
